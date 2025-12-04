@@ -1,5 +1,5 @@
 {
-  "name": "@elgentos/magento2-dev-mcp",
+  "name": "@iflow-mcp/magento2-dev-mcp",
   "version": "1.0.2",
   "description": "Magento 2 Development MCP Server for AI agents - provides cache management, module tools, and system diagnostics",
   "main": "dist/index.js",
